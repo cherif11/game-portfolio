@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cherif Kerzazi — Android Game Developer</title>
+<meta name="description" content="Solo Android game developer from Algeria building hyper-casual and hybrid-casual games: Helix Smash, Juice Bar and Sky Ladder.">
+<style>
+  :root{color-scheme:dark;--bg:#0b1020;--card:#151c33;--text:#f5f7ff;--muted:#b9c2dd;--accent:#ffd23f;--line:#28345c}
+  *{box-sizing:border-box} body{margin:0;font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;background:radial-gradient(1000px 500px at 50% -100px,#24356b,var(--bg));color:var(--text)}
+  main{max-width:1120px;margin:auto;padding:56px 20px 72px}
+  .eyebrow{color:var(--accent);font-weight:800;letter-spacing:.14em;text-transform:uppercase;font-size:13px}
+  h1{font-size:clamp(38px,7vw,72px);line-height:1.02;margin:14px 0 18px}
+  .intro{font-size:clamp(18px,2.6vw,24px);line-height:1.55;color:var(--muted);max-width:820px}
+  .tags{display:flex;flex-wrap:wrap;gap:10px;margin:28px 0 44px}.tag{border:1px solid var(--line);background:#ffffff10;border-radius:999px;padding:9px 14px;font-weight:700}
+  .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+  article{background:linear-gradient(180deg,#1a2342,var(--card));border:1px solid var(--line);border-radius:26px;overflow:hidden;box-shadow:0 24px 60px #0008}
+  .shots{display:grid;grid-template-columns:1fr 1fr;gap:3px;background:#000}.shots.single{grid-template-columns:1fr}
+  .shots img{width:100%;height:390px;object-fit:cover;object-position:top;display:block;background:#222}
+  .shots.single img{height:390px;object-fit:cover}
+  .body{padding:24px} h2{font-size:30px;margin:0 0 8px}.status{color:var(--accent);font-weight:800;margin:0 0 14px}
+  p{color:var(--muted);line-height:1.65} ul{color:var(--muted);line-height:1.7;padding-left:20px}
+  footer{margin-top:44px;padding:26px;border:1px solid var(--line);border-radius:22px;background:#ffffff08;color:var(--muted);line-height:1.65}
+  @media(max-width:860px){.grid{grid-template-columns:1fr}.shots img{height:460px}}
+</style>
+</head>
+<body>
+<main>
+  <div class="eyebrow">Android games portfolio</div>
+  <h1>Cherif Kerzazi</h1>
+  <p class="intro">Solo Android game developer from Algeria building hyper-casual and hybrid-casual games with simple, instantly readable core loops.</p>
+  <div class="tags"><span class="tag">Hyper-casual</span><span class="tag">Hybrid-casual</span><span class="tag">Android</span><span class="tag">Arcade</span><span class="tag">Puzzle</span></div>
+
+  <section class="grid">
+    <article>
+      <div class="shots">
+        <img src="assets/helix-smash.jpg" alt="Helix Smash gameplay screenshot">
+        <img src="assets/helix-heroes.jpg" alt="Helix Smash hero selection screenshot">
+      </div>
+      <div class="body">
+        <h2>Helix Smash</h2>
+        <p class="status">Google Play closed testing</p>
+        <p>A superhero helix arcade game: rotate the tower, smash through platforms, collect coins and gems, and unlock heroes across colorful levels.</p>
+        <ul><li>Level progression and hero collection</li><li>Rewarded and interstitial ads</li><li>One-time Remove Ads purchase</li></ul>
+      </div>
+    </article>
+
+    <article>
+      <div class="shots">
+        <img src="assets/juice-bar.jpg" alt="Juice Bar gameplay screenshot">
+        <img src="assets/juice-bar-2.jpg" alt="Juice Bar customer order screenshot">
+      </div>
+      <div class="body">
+        <h2>Juice Bar</h2>
+        <p class="status">Google Play closed testing</p>
+        <p>A fruit-matching puzzle game where players chain fruits to complete customer juice orders and trigger juicy combos.</p>
+        <ul><li>Customer orders and recipe goals</li><li>Chain combos and score progression</li><li>Bright casual puzzle presentation</li></ul>
+      </div>
+    </article>
+
+    <article>
+      <div class="shots single">
+        <img src="assets/sky-ladder-icon.jpg" alt="Sky Ladder game icon">
+      </div>
+      <div class="body">
+        <h2>Sky Ladder</h2>
+        <p class="status">Playable prototype in development</p>
+        <p>A clean 2D cartoon arcade game where a bouncing red ball climbs an endless two-column ladder of safe, danger and boost tiles.</p>
+        <ul><li>One-touch, instantly readable mechanic</li><li>Endless score chasing</li><li>Performance-optimized Android build</li></ul>
+      </div>
+    </article>
+  </section>
+
+  <footer>
+    <strong style="color:var(--text)">Current focus:</strong> testing simple game hooks, improving retention and progression, and preparing prototypes for publisher marketability tests. Helix Smash and Juice Bar are in Google Play closed testing and have not launched publicly yet.
+  </footer>
+</main>
+</body>
+</html>
